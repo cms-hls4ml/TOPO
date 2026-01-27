@@ -7,7 +7,7 @@ HLS_ROOT := ../../hls
 HLS4ML_INCLUDE := $(EMULATOR_EXTRAS)/include/hls4ml
 INCLUDES := -I$(HLS4ML_INCLUDE) -I$(AP_TYPES) -I$(HLS_ROOT)/include
 LD_FLAGS := -L$(EMULATOR_EXTRAS)/lib64 -lemulator_interface
-ALL_VERSIONS:=TOPO_HHbbWW_1mu_v2/topo_HHbbWW_1mu_v2.so TOPO_HHbbWW_1mu_v3/topo_HHbbWW_1mu_v3.so
+ALL_VERSIONS:=TOPO_HHbbWW_1mu_v2/topo_HHbbWW_1mu_v2.so TOPO_HHbbWW_1mu_v3/topo_HHbbWW_1mu_v3.so TOPO_HHbbWW_1mu_v4/topo_HHbbWW_1mu_v4.so TOPO_HHbbWW_1mu_v5/topo_HHbbWW_1mu_v5.so
 
 .DEFAULT_GOAL := all
 .PHONY: all clean install
